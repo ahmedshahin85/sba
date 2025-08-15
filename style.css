@@ -1,0 +1,152 @@
+/* Basic, clean, responsive styles */
+:root {
+  --bg: #f6f7f2;
+  --card: #ffffff;
+  --ink: #16210e;
+  --muted: #6b7280;
+  --brand: #223614;
+  --accent: #0ea5e9;
+  --danger: #dc2626;
+  --radius: 18px;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+  color: var(--ink);
+  background: var(--bg);
+}
+
+.site-header {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 18px 22px;
+  border-bottom: 1px solid #e5e7eb;
+  background: #eff2df;
+}
+
+.site-header img {
+  height: 48px;
+  width: 48px;
+}
+
+.site-header .title {
+  font-size: 22px;
+  font-weight: 600;
+  color: var(--brand);
+}
+
+.container {
+  max-width: 960px;
+  margin: 24px auto;
+  padding: 0 16px;
+}
+
+.container.narrow {
+  max-width: 760px;
+}
+
+.page-title {
+  margin-top: 8px;
+  margin-bottom: 8px;
+}
+
+.card {
+  background: var(--card);
+  border-radius: var(--radius);
+  padding: 20px;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.05);
+}
+
+.card.center { text-align: center; }
+
+.form-row {
+  margin-bottom: 16px;
+  display: grid;
+  gap: 8px;
+}
+
+input[type="text"], input[type="email"] {
+  padding: 12px 14px;
+  border: 1px solid #d1d5db;
+  border-radius: 12px;
+  font-size: 16px;
+}
+
+.btn {
+  display: inline-block;
+  padding: 10px 16px;
+  border-radius: 12px;
+  border: none;
+  background: #e5e7eb;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.btn.primary { background: var(--accent); color: white; }
+.btn.danger { background: var(--danger); color: white; }
+
+.btn:disabled { opacity: 0.6; cursor: not-allowed; }
+
+.muted { color: var(--muted); }
+
+.grid-choices {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 16px;
+  margin-top: 16px;
+}
+
+.tile {
+  text-align: left;
+  padding: 18px;
+  border-radius: var(--radius);
+  border: 1px solid #d1d5db;
+  background: white;
+  cursor: pointer;
+}
+.tile:hover { outline: 2px solid var(--accent); }
+
+/* Exam */
+#progressBar {
+  height: 10px;
+  background: #e5e7eb;
+  border-radius: 8px;
+  overflow: hidden;
+  margin-top: 10px;
+}
+#progressFill {
+  height: 100%;
+  width: 0%;
+  background: var(--accent);
+}
+
+.stem {
+  font-size: 18px;
+  margin-bottom: 14px;
+}
+
+.options {
+  display: grid;
+  gap: 10px;
+}
+
+.option {
+  border: 1px solid #d1d5db;
+  border-radius: 12px;
+  padding: 12px;
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  background: #fafafa;
+}
+
+.nav-buttons {
+  display: flex;
+  gap: 10px;
+  justify-content: flex-end;
+  margin-top: 16px;
+}
